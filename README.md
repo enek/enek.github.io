@@ -6,9 +6,9 @@ Personal website for Kenny Dickie (`@enek`), hosted on GitHub Pages at [`www.ene
 
 - `index.html` — Concise, functional single-page site
 - `styles.css` — Light/dark theme palette derived from the mascot photo
-- `script.js` — Theme switcher, live repository filter, and email copy helper
+- `script.js` — Theme switcher and dynamic footer year
 - `404.html` — Custom GitHub Pages 404 page
-- `assets/mascot.jpg` & `assets/logo.png` — Mascot portrait and cropped logo
+- `assets/bio.jpg` & `assets/logo.png` — Bio portrait and mascot logo
 - `favicon.png` & `apple-touch-icon.png` — Mascot favicons
 - `CNAME` — Custom domain (`www.enek.net`)
 - `.nojekyll` — Static file serving without Jekyll

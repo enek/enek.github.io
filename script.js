@@ -37,53 +37,6 @@
     });
   }
 
-  // Copy email with direct inline feedback
-  const copyButtons = document.querySelectorAll('[data-copy-email]');
-  copyButtons.forEach((btn) => {
-    btn.addEventListener('click', async () => {
-      const email = btn.getAttribute('data-copy-email') || '';
-      if (!email) return;
-      const original = btn.textContent;
-      try {
-        await navigator.clipboard.writeText(email);
-        btn.textContent = 'Copied';
-      } catch {
-        btn.textContent = email;
-      }
-      setTimeout(() => {
-        btn.textContent = original;
-      }, 1800);
-    });
-  });
-
-  // Live project filter
-  const searchInput = document.getElementById('project-filter');
-  const projectRows = Array.from(document.querySelectorAll('.project-row'));
-  const emptyState = document.getElementById('project-empty');
-  const countEl = document.getElementById('project-count');
-
-  if (searchInput && projectRows.length) {
-    const updateFilter = () => {
-      const q = searchInput.value.trim().toLowerCase();
-      let visible = 0;
-      projectRows.forEach((row) => {
-        const text = row.textContent.toLowerCase();
-        const match = !q || text.includes(q);
-        row.hidden = !match;
-        if (match) visible += 1;
-      });
-      if (emptyState) {
-        emptyState.hidden = visible > 0;
-      }
-      if (countEl) {
-        countEl.textContent = `${visible} of ${projectRows.length}`;
-      }
-    };
-
-    searchInput.addEventListener('input', updateFilter);
-    updateFilter();
-  }
-
   // Current year
   const yearEl = document.getElementById('year');
   if (yearEl) {
