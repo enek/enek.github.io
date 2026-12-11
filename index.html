@@ -11,25 +11,13 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <div class="palette-bar" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="#top">
-        <img class="brand-logo" src="./assets/logo.png" alt="enek mascot logo" width="30" height="30">
-        <span>Kenny Dickie</span>
-        <span class="brand-handle">@enek</span>
-      </a>
-
-      <div class="nav-right">
-        <button class="btn" id="theme-toggle" type="button">Light mode</button>
-      </div>
-    </div>
-  </header>
-
+  <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+  <button class="btn theme-toggle-float" id="theme-toggle" type="button">Light mode</button>
   <main class="container" id="top">
-    <section class="panel" id="overview" aria-labelledby="overview-heading">
-      <div class="overview-grid">
+    <section class="panel floating-card" id="overview" aria-labelledby="overview-heading">
+      <div class="palette-bar" aria-hidden="true"></div>
+      <div class="card-body">
+        <div class="overview-grid">
         <figure class="mascot-frame">
           <img src="./assets/bio.jpg" alt="Kenny Dickie" width="640" height="640">
         </figure>
@@ -37,7 +25,6 @@
         <div>
           <div class="overview-head">
             <h1 id="overview-heading">Kenny Dickie</h1>
-            <span class="badge">Edmonton, AB</span>
           </div>
 
           <p class="overview-summary">
@@ -70,22 +57,11 @@
               <dd>Edmonton, Alberta</dd>
             </div>
           </dl>
-
-          <div class="overview-actions">
-            <a class="btn btn-primary" href="https://www.linkedin.com/in/kenny-dickie/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="btn" href="https://github.com/enek" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-          </div>
+        </div>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>&copy; <span id="year">2026</span> Kenny Dickie</span>
-      <span>Hosted on GitHub Pages · <a href="https://www.enek.net">www.enek.net</a></span>
-    </div>
-  </footer>
 
   <script src="./script.js"></script>
 </body>
