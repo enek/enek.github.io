@@ -1,16 +1,17 @@
 # enek.github.io
 
-Personal portfolio website for Kenny Dickie (`@enek`), hosted on GitHub Pages at [`www.enek.net`](https://www.enek.net).
+Personal website for Kenny Dickie (`@enek`), hosted on GitHub Pages at [`www.enek.net`](https://www.enek.net).
 
 ## Structure
 
-- `index.html` — Main single-page portfolio
-- `styles.css` — Responsive light/dark theme styling
-- `script.js` — Theme persistence, mobile navigation, scroll reveal, and email copy helper
+- `index.html` — Concise, functional single-page site
+- `styles.css` — Light/dark theme palette derived from the mascot photo
+- `script.js` — Theme switcher, live repository filter, and email copy helper
 - `404.html` — Custom GitHub Pages 404 page
-- `favicon.svg` — Site icon
-- `CNAME` — Custom domain configuration (`www.enek.net`)
-- `.nojekyll` — Disables Jekyll processing for fast static deployment
+- `assets/mascot.jpg` & `assets/logo.png` — Mascot portrait and cropped logo
+- `favicon.png` & `apple-touch-icon.png` — Mascot favicons
+- `CNAME` — Custom domain (`www.enek.net`)
+- `.nojekyll` — Static file serving without Jekyll
 
 ## Local Preview
 
