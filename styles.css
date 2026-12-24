@@ -328,6 +328,13 @@ main.container {
   white-space: nowrap;
 }
 
+@media (min-width: 721px) {
+  .info-item-book {
+    grid-column: 1 / -1;
+    order: 1;
+  }
+}
+
 /* Responsive */
 @media (max-width: 720px) {
   main.container {
